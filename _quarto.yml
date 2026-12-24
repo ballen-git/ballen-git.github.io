@@ -20,8 +20,8 @@ website:
         text: Capstone
       - href: projects.qmd
         text: Projects
-      - href: resume.qmd
-        text: Resume
+      - href: curriculum-vitae.qmd
+        text: Curriculum Vitae
       - href: about.qmd
         text: About
       - icon: github
