@@ -37,40 +37,48 @@ toc: true
 | **Workflow** | Git, Quarto |
 | **Communication** | Technical writing, data visualization |
 
-## Research and Academic Experience 
+## Research Experience
 
-**MSDS Capstone Project** – Willamette University, Salem, OR 
+**Research Assistant**
+Sept. 2025 – present
+Willamette Moral Psychology Lab 
+Department of Psychology
+Willamette University
+Faculty Mentor: Dr. Caleb Reynolds
 
-*Summer 2026*
+**Institutional Research Assistant**
+Sept. 2025 – Aug. 2026
+Center for Quantitative Understanding, Analysis, and Design
+School of Computing and Information Sciences
+Willamette University
+Faculty Mentor: Dr. Heather Kitada-Smalley
 
-- Conducted confirmatory factor analysis to validate the 21-item Depression Anxiety Stress Scales (DASS-21) measure for between gender comparisons and replicated findings of average gender differences in depression, anxiety, stress, personality, and personality as a predictor of mental health using the Answers to Answers to the Depression Anxiety Stress Scales data set available from the Open Psychometrics Project.
+**Master of Data Science Capstone**
+May 2026 – Aug. 2026
+School of Computing and Information Sciences
+Willamette University
+Faculty Mentor: Dr. Lucas Cordova
 
-**MSDS Adv. ML Final Project** — Willamette University, Salem, OR 
+**Master of Data Science Machine Learning Project**
+May 2026 – Aug. 2026
+School of Computing and Information Sciences
+Willamette University
+Faculty Mentor: Dr. Haiyan Cheng
 
-*Summer 2026*
+**Undergraduate Senior Research Internship**
+Dec. 2024 – Mar. 2025
+Model Minority Stereotype Lab
+Department of Psychology
+Willamette University
+Faculty Mentor: Dr. Melissa Witkow
 
-- Applied machine learning models such as XGBoost, AdaBoost, LightGBM, with Ensemble to extract important features predictive of depression, anxiety, and stress using the DASS-21 subscales for males and females with moderate to severe symptoms. Conducted a separate analysis using personality and demographic information toward the same end.
+## Manuscripts in Preparation
 
-**Research Assistant** — Willamette University, Salem, OR 
+<p style="padding-left: 2em; text-indent: -2em;">
+**Allen, B.**, & Reynolds, C. J. (2026). *Probing response style dynamics using trait honesty measures.* Manuscript in preparation.
+</p>
 
-*Fall 2025 — Summer 2026*
-
-- Used repeated measures analyses (ANOVA, multilevel modeling) to study response styles used in trait honesty scales (with Caleb Reynolds, Ph.D).
-
-**Institutional Research Assistant** – Willamette University, Salem, OR 
-
-*Fall 2025 — Summer 2026*
-
-- Conducted a literature review and assisted in survey construction to study the relationship
-between sense of community and student retention in STEM.
-
-**Senior Research Project** – Willamette University, Salem, OR 
-
-*Spring 2024 — Spring 2025*
-
-- Explored academic help-seeking behavior among Asian American college students based on internalization of the Model Minority Stereotypes (with Melissa Witkow, Ph.D).
-- During the project, I applied for IRB approval, wrote survey questions, collected and analyzed data (e.g., correlation, multiple regression), which culminated in a research paper and presentation at Willamette’s Student Scholarship Recognition Day event.
-
+## Unpublished Manuscripts
 
 ## Work Experience
 
