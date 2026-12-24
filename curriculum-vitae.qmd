@@ -39,38 +39,39 @@ toc: true
 
 ## Research Experience
 
-**Research Assistant**
-Sept. 2025 – present
-Willamette Moral Psychology Lab 
-Department of Psychology
-Willamette University
-Faculty Mentor: Dr. Caleb Reynolds
+**Research Assistant**\
+Sept. 2025 – present\
+Willamette Moral Psychology Lab \
+Department of Psychology\
+Willamette University\
+Faculty Mentor: Dr. Caleb Reynolds\
 
-**Institutional Research Assistant**
-Sept. 2025 – Aug. 2026
-Center for Quantitative Understanding, Analysis, and Design
-School of Computing and Information Sciences
-Willamette University
+**Institutional Research Assistant**\
+Sept. 2025 – Aug. 2026\
+Center for Quantitative Understanding, Analysis, and Design\
+School of Computing and Information Sciences\
+Willamette University\
+
 Faculty Mentor: Dr. Heather Kitada-Smalley
 
-**Master of Data Science Capstone**
-May 2026 – Aug. 2026
-School of Computing and Information Sciences
-Willamette University
-Faculty Mentor: Dr. Lucas Cordova
+**Master of Data Science Capstone**\
+May 2026 – Aug. 2026\
+School of Computing and Information Sciences\
+Willamette University\
+Faculty Mentor: Dr. Lucas Cordova\
 
-**Master of Data Science Machine Learning Project**
-May 2026 – Aug. 2026
-School of Computing and Information Sciences
-Willamette University
-Faculty Mentor: Dr. Haiyan Cheng
+**Master of Data Science Machine Learning Project**\
+May 2026 – Aug. 2026\
+School of Computing and Information Sciences\
+Willamette University\
+Faculty Mentor: Dr. Haiyan Cheng\
 
-**Undergraduate Senior Research Internship**
-Dec. 2024 – Mar. 2025
-Model Minority Stereotype Lab
-Department of Psychology
-Willamette University
-Faculty Mentor: Dr. Melissa Witkow
+**Undergraduate Senior Research Internship**\
+Dec. 2024 – Mar. 2025\
+Model Minority Stereotype Lab\
+Department of Psychology\
+Willamette University\
+Faculty Mentor: Dr. Melissa Witkow\
 
 ## Manuscripts in Preparation
 
@@ -78,7 +79,28 @@ Faculty Mentor: Dr. Melissa Witkow
 **Allen, B.**, & Reynolds, C. J. (2026). *Probing response style dynamics using trait honesty measures.* Manuscript in preparation.
 </p>
 
+<p style="padding-left: 2em; text-indent: -2em;">
+**Allen, B.**, Silva-Mendez, E., & Kitada-Smalley, H. (2026). *Encoding a community: How computer science and data science tutoring spaces drive student persistence.* Manuscript in preparation.
+</p>
+
 ## Unpublished Manuscripts
+
+<p style="padding-left: 2em; text-indent: -2em; line-height: 1.3; margin-bottom: 0.5em;">
+  <strong>Allen, B.</strong> (2026). *Gender differences or schmifferences: Testing replication with open-source data* [Unpublished manuscript]. School of Computing and Information Sciences, Willamette University. <a href="https://ballen-git.github.io/capstone.html">https://ballen-git.github.io/capstone.html</a>
+</p>
+
+<p style="padding-left: 2em; text-indent: -2em; line-height: 1.3; margin-bottom: 0.5em;">
+  <strong>Allen, B.</strong> (2026). *Males and females (machine) learning to express emotions granularly* [Unpublished manuscript]. School of Computing and Information Sciences, Willamette University. <a href="https://ballen-git.github.io/projects/data-515-final/">https://ballen-git.github.io/projects/data-515-final/</a>
+</p>
+
+<p style="padding-left: 2em; text-indent: -2em; line-height: 1.3; margin-bottom: 0.5em;">
+<strong>Allen, B.</strong>, & Parker, S. (2026). Red state, blue state, mental state: The psychological impact of Dobbs v. Jackson on Americans across the political divide [Unpublished manuscript]. School of Computing and Information Sciences, Willamette University. <a href="https://ballen-git.github.io/projects/data-501-final/">https://ballen-git.github.io/projects/data-501-final/</a>
+</p>
+
+<p style="padding-left: 2em; text-indent: -2em; line-height: 1.3; margin-bottom: 0.5em;">
+<strong>Allen, B.</strong> (2025). The model minority stereotype and help-seeking in Asian American college students [Unpublished manuscript]. Department of Psychology, Willamette University. <a href="https://ballen-git.github.io/projects/psyc-497-senior-internship/">https://ballen-git.github.io/projects/psyc-497-senior-internship/</a>
+</p>
+
 
 ## Work Experience
 
