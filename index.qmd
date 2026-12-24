@@ -17,8 +17,8 @@ about:
       text: Email
       href: mailto:bradley.allen@outlook.com
     - icon: file-earmark-pdf
-      text: Resume
-      href: resume.qmd
+      text: Curriculum Vitae
+      href: curriculum-vitae.qmd
 ---
 
 
