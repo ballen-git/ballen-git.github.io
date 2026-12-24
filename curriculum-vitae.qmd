@@ -12,72 +12,67 @@ toc: true
 
 ## Education
 
-**Willamette University**, Salem, OR
+::: {style="padding-left: 2em; text-indent: -2em; line-height: 1.3;"}
+| **Willamette University**, Salem, OR
+| M.S. Data Science *(2026)*
+| B.S. Data Science *(2026)* — *Magna Cum Laude*
+| B.A. Psychology *(2026)* — *Magna Cum Laude*, Department Honors
+| &nbsp;
 
-- M.S. Data Science *(2026)*
+| **Chemeketa Community College**, Salem, OR
+| A.A. General Studies *(2023)*
+:::
 
-- B.S. Data Science *(2026)*
-
-  - *Magna Cum Laude*
-
-- B.A. Psychology *(2026)*
-
-  - *Magna Cum Laude*, Department Honors
-
-**Chemeketa Community College**, Salem, OR
-
-- A.A. General Studies *(2023)*
-
-## Skills
-
-| Area | Tools |
-|------|-------|
-| **Languages** | R, Python, SQL |
-| **Data & ML** | tidyverse / pandas, scikit-learn |
-| **Workflow** | Git, Quarto |
-| **Communication** | Technical writing, data visualization |
 
 ## Research Experience
 
-**Research Assistant**\
-Sept. 2025 – present\
-Willamette Moral Psychology Lab \
-Department of Psychology\
-Willamette University\
-Faculty Mentor: Dr. Caleb Reynolds\
+::: {style="padding-left: 2em; text-indent: -2em; line-height: 1.3;"}
+| **Research Assistant**
+| Sept. 2025 – present
+| Willamette Moral Psychology Lab
+| Department of Psychology
+| Willamette University
+| Faculty Mentor: Dr. Caleb Reynolds
+| &nbsp;
 
-**Institutional Research Assistant**\
-Sept. 2025 – Aug. 2026\
-Center for Quantitative Understanding, Analysis, and Design\
-School of Computing and Information Sciences\
-Willamette University\
+| **Institutional Research Assistant**
+| Sept. 2025 – Aug. 2026
+| Center for Quantitative Understanding, Analysis, and Design
+| School of Computing and Information Sciences
+| Willamette University
+| Faculty Mentor: Dr. Heather Kitada-Smalley
+| &nbsp;
 
-Faculty Mentor: Dr. Heather Kitada-Smalley
+| **Master of Data Science Capstone**
+| May 2026 – Aug. 2026
+| School of Computing and Information Sciences
+| Willamette University
+| Faculty Mentor: Dr. Lucas Cordova
+| &nbsp;
 
-**Master of Data Science Capstone**\
-May 2026 – Aug. 2026\
-School of Computing and Information Sciences\
-Willamette University\
-Faculty Mentor: Dr. Lucas Cordova\
+| **Master of Data Science Machine Learning Project**
+| May 2026 – Aug. 2026
+| School of Computing and Information Sciences
+| Willamette University
+| Faculty Mentor: Dr. Haiyan Cheng
+| &nbsp;
 
-**Master of Data Science Machine Learning Project**\
-May 2026 – Aug. 2026\
-School of Computing and Information Sciences\
-Willamette University\
-Faculty Mentor: Dr. Haiyan Cheng\
+| **Undergraduate Senior Research Internship**
+| Dec. 2024 – Mar. 2025
+| Model Minority Stereotype Lab
+| Department of Psychology
+| Willamette University
+| Faculty Mentor: Dr. Melissa Witkow
+:::
 
-**Undergraduate Senior Research Internship**\
-Dec. 2024 – Mar. 2025\
-Model Minority Stereotype Lab\
-Department of Psychology\
-Willamette University\
-Faculty Mentor: Dr. Melissa Witkow\
+
 
 ## Manuscripts in Preparation
 
 <p style="padding-left: 2em; text-indent: -2em;">
 **Allen, B.**, & Reynolds, C. J. (2026). *Probing response style dynamics using trait honesty measures.* Manuscript in preparation.
 </p>
+
 
 <p style="padding-left: 2em; text-indent: -2em;">
 **Allen, B.**, Silva-Mendez, E., & Kitada-Smalley, H. (2026). *Encoding a community: How computer science and data science tutoring spaces drive student persistence.* Manuscript in preparation.
@@ -89,55 +84,90 @@ Faculty Mentor: Dr. Melissa Witkow\
   <strong>Allen, B.</strong> (2026). *Gender differences or schmifferences: Testing replication with open-source data* [Unpublished manuscript]. School of Computing and Information Sciences, Willamette University. <a href="https://ballen-git.github.io/capstone.html">https://ballen-git.github.io/capstone.html</a>
 </p>
 
+
 <p style="padding-left: 2em; text-indent: -2em; line-height: 1.3; margin-bottom: 0.5em;">
   <strong>Allen, B.</strong> (2026). *Males and females (machine) learning to express emotions granularly* [Unpublished manuscript]. School of Computing and Information Sciences, Willamette University. <a href="https://ballen-git.github.io/projects/data-515-final/">https://ballen-git.github.io/projects/data-515-final/</a>
 </p>
+
 
 <p style="padding-left: 2em; text-indent: -2em; line-height: 1.3; margin-bottom: 0.5em;">
 <strong>Allen, B.</strong>, & Parker, S. (2026). Red state, blue state, mental state: The psychological impact of Dobbs v. Jackson on Americans across the political divide [Unpublished manuscript]. School of Computing and Information Sciences, Willamette University. <a href="https://ballen-git.github.io/projects/data-501-final/">https://ballen-git.github.io/projects/data-501-final/</a>
 </p>
 
+
 <p style="padding-left: 2em; text-indent: -2em; line-height: 1.3; margin-bottom: 0.5em;">
 <strong>Allen, B.</strong> (2025). The model minority stereotype and help-seeking in Asian American college students [Unpublished manuscript]. Department of Psychology, Willamette University. <a href="https://ballen-git.github.io/projects/psyc-497-senior-internship/">https://ballen-git.github.io/projects/psyc-497-senior-internship/</a>
 </p>
 
+## Presentations
+
+<p style="padding-left: 2em; text-indent: -2em; line-height: 1.3; margin-bottom: 0.5em;">
+Reynolds, C. J. & <strong>Allen, B.</strong> (2026, October). Response styles aren’t a huge problem for honesty scales [Oral presentation]. SPSP Early Career Mini-Conference. Remote.
+</p>
+
+<p style="padding-left: 2em; text-indent: -2em; line-height: 1.3; margin-bottom: 0.5em;">
+<strong>Allen, B.</strong> (2026, August 10). *Testing replication with open-source data* [Poster presentation]. Willamette University MS Capstone Night, Salem, OR, United States.
+</p>
+
+<p style="padding-left: 2em; text-indent: -2em; line-height: 1.3; margin-bottom: 0.5em;">
+<strong>Allen, B.</strong>, Edwards, S., Duncan, H., & Dem, M. (2025, April 16). *The impact of substances on sleep quality* [Oral presentation]. Willamette University Student Scholarship Recognition Day, Salem, OR, United States.
+</p>
+
+<p style="padding-left: 2em; text-indent: -2em; line-height: 1.3; margin-bottom: 0.5em;">
+<strong>Allen, B.</strong> (2025, April 16). *The model minority stereotype and help-seeking in Asian American college students* [Poster presentation]. Willamette University Student Scholarship Recognition Day, Salem, OR, United States.
+</p>
 
 ## Work Experience
 
-**Teaching Assistant** — Willamette University, Salem, OR
+::: {style="padding-left: 2em; text-indent: -2em; line-height: 1.3;"}
+| **Teaching Assistant**
+| Jan. 2026 – May 2026
+| Inferential Statistics in R (Data 152)
+| School of Computing and Information Sciences
+| Willamette University
+| &nbsp;
 
-*January 2026 – May 2026*
+| **Intro to Psychology Tutor**
+| Mar. 2024 – May 2025
+| Department of Psychology
+| Willamette University
+| &nbsp;
 
-- Provided embedded tutoring support for 34 students in an introductory inferential statistics course. Key tasks included attending course meetings, holding office hours, creating keys to homework assignments, and grading assignments with detailed feedback.
+| **Writing, Math, Psychology Tutor**
+| June 2022 – Aug. 2023
+| Academic Support Services
+| Chemeketa Community College
+:::
 
-**Intro to Psychology Tutor** — Willamette University, Salem, OR 
+## Professional Experience
 
-*March 2024 – May 2025*
+::: {style="padding-left: 2em; text-indent: -2em; line-height: 1.3;"}
+| **AC&E Electric Company** — Salem, OR
+| ***Operations Manager***
+| Nov. 2011 – Mar. 2021
+| &nbsp;
+| ***Project Manager***
+| June 2008 – Nov. 2011
+:::
 
-- Applied CRLA training to improve student outcomes in intro to psychology courses.
+## Awards and Honors
 
-**CRLA Certified Tutor** — Chemeketa Community College, Salem, OR 
+::: {style="line-height: 1.3;"}
+| *Psychology Department Honors*, Willamette University (2026)
+| *College Honors*, Willamette University (Fall 2023, Fall 2024, Spring 2025)
+| *Trustees’ Scholarship*, Willamette University (Fall 2023 – Spring 2026)
+| *Honor Roll*, Chemeketa Community College (Summer 2023)
+| *President’s List*, Chemeketa Community College (8x, 2021–2023)
+| *Phi Theta Kappa Honors Society*, Chemeketa Community College (Spring 2022)
+:::
 
-*June 2022 – August 2023*
+## Research Skills
 
-- Tutored students in math, writing, and psychology (i.e., intro, life span development).
-- Applied College Reading and Learning Association (CRLA) training, including active
-listening, Socratic questioning, and Bloom’s Taxonomy to enhance student learning in
-non-traditional students of diverse backgrounds.
-
-**Operations Manager** — AC&E Electric Company, Salem, OR 
-
-*November 2011 – March 2021*
-
-**Project Manager** — AC&E Electric Company, Salem OR 
-
-*June 2008 – November 2011*
-
-- Accomplishment framed as impact, not a task description.
-- Another accomplishment with a number in it if you have one.
-
-## Projects
-
-**Gender Differences or Schmifferences** — see the [Capstone page](capstone.qmd) for the full story.
-
-- This was a replication study to support findings from existing studies that I used to showcase my analysis skills.
+| Area | Tools |
+|------|-------|
+| **Languages** | R, Python, SQL |
+| **Software** | R Studio, VS Code, Jamovi, Microsoft (Word, Excel), Google (Docs, Sheets, Forms) |
+| **Data & ML** | tidyverse / pandas, scikit-learn |
+| **Statistical Analyses** | Cross-classified MLM, multi-group confirmatory factor analysis, mixed effects ANOVA, mediation, moderation, multiple regression |
+| **Workflow** | Git Hub, Quarto |
+| **Communication** | Technical writing, data visualization |
