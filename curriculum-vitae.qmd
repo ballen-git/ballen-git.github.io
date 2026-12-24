@@ -38,7 +38,6 @@ toc: true
 | **Institutional Research Assistant**
 | Sept. 2025 – Aug. 2026
 | Center for Quantitative Understanding, Analysis, and Design
-| School of Computing and Information Sciences
 | Willamette University
 | Faculty Mentor: Dr. Heather Kitada-Smalley
 | &nbsp;
