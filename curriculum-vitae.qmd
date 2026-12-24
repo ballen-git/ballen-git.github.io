@@ -171,3 +171,13 @@ Reynolds, C. J. & <strong>Allen, B.</strong> (2026, October). Response styles ar
 | **Statistical Analyses** | Cross-classified MLM, multi-group confirmatory factor analysis, mixed effects ANOVA, mediation, moderation, multiple regression |
 | **Workflow** | Git Hub, Quarto |
 | **Communication** | Technical writing, data visualization |
+
+## Other Training
+
+::: {style="padding-left: 2em; text-indent: -2em; line-height: 1.3;"}
+| **College Reading and Learning Association**
+| Level II Tutor *(Spring 2023)*
+| Level I Tutor *(Fall 2022)*
+| <a href="https://crla.net/page/ittpcrequirements">https://crla.net/page/ittpcrequirements</a>
+:::
+
