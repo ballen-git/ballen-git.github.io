@@ -179,5 +179,13 @@ Reynolds, C. J. & <strong>Allen, B.</strong> (2026, October). Response styles ar
 | Level II Tutor *(Spring 2023)*
 | Level I Tutor *(Fall 2022)*
 | <a href="https://crla.net/page/ittpcrequirements">https://crla.net/page/ittpcrequirements</a>
-:::
+| &nbsp;
 
+| **CompTIA**
+| Dec. 2007
+| Credential ID: COMP001006776967
+| <a href="https://verify.CompTIA.org">https://verify.CompTIA.org</a>
+| <a href="https://crla.net/page/ittpcrequirements">A+</a> (Verification Code: Z29XB4B3SH11Q23E)
+| <a href="https://www.comptia.org/en-us/certifications/network/">Network+</a> (Verification Code: 9TMW5B7SL2FEQ3S5)
+| <a href="https://www.comptia.org/en-us/certifications/security/">Security+</a> (Verification Code: PZE86V35LJFQ1SKV)
+:::
