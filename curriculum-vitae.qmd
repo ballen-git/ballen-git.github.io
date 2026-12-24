@@ -178,15 +178,14 @@ Reynolds, C. J. & <strong>Allen, B.</strong> (2026, October). Response styles ar
 | &nbsp;
 
 | **CompTIA**
-| Dec. 2007 
 | Credential ID: COMP001006776967 
 | Verify: <https://verify.CompTIA.org>
 :::
 
 ::: {style="margin-left: 2em;"}
-| Certification | Verification Code |
-| :--- | :--- |
-| [A+](https://www.comptia.org/en-us/certifications/a/core-1-v15/) | Z29XB4B3SH11Q23E |
-| [Network+](https://www.comptia.org/en-us/certifications/network/) | 9TMW5B7SL2FEQ3S5 |
-| [Security+](https://www.comptia.org/en-us/certifications/security/) | PZE86V35LJFQ1SKV |
+| Certification | Date | Verification Code |
+| :--- | :--- | :--- |
+| [A+](https://www.comptia.org/en-us/certifications/a/core-1-v15/) | Dec. 2007 | Z29XB4B3SH11Q23E |
+| [Network+](https://www.comptia.org/en-us/certifications/network/) | Dec. 2007 | 9TMW5B7SL2FEQ3S5 |
+| [Security+](https://www.comptia.org/en-us/certifications/security/) | Dec. 2007 | PZE86V35LJFQ1SKV |
 :::
