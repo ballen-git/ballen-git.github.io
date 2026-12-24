@@ -190,7 +190,7 @@ Reynolds, C. J. & <strong>Allen, B.</strong> (2026, October). Response styles ar
 ::: {style="margin-left: 2em;"}
 | Certification | Verification Code |
 | :--- | :--- |
-| [A+](https://comptia.org) | Z29XB4B3SH11Q23E |
+| [A+](https://www.comptia.org/en-us/certifications/a/core-1-v15/) | Z29XB4B3SH11Q23E |
 | [Network+](https://www.comptia.org/en-us/certifications/network/) | 9TMW5B7SL2FEQ3S5 |
 | [Security+](https://www.comptia.org/en-us/certifications/security/) | PZE86V35LJFQ1SKV |
 :::
